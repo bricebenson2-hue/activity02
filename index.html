@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Flex-box</title>
+     <link rel="stylesheet" href="flex-box.css">
+ </head>
+ <style>
+  .div-1, .div-2, .div-3{
+    width: 500px;
+    height: 255px;
+    background-color:#087d08;
+    border-radius: 20px;
+}
+
+.container{
+    height: 60vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+h2{
+    text-align: center;
+    font-size: 25px;
+    color: rgb(241, 195, 109);
+}
+
+p{
+    text-align: center;
+    color: white;
+    font-size: 20px;
+}
+
+ </style>
+ <body style="background-image: url(./bg2.jpg); width: 100vw; height: 100vh; background-repeat: no-repeat; background-size: cover; background-position: bottom;">
+  <h1 style="text-align: center; font-size: 60px; color: aqua;"> Welcome to my<br> Business </h1>
+  
+     <div class="container">
+
+        <div class="div-1">
+          <h2>Mission</h2>
+          <p>The goal of this project is to deliver a high-quality, efficient, and user-focused solution that addresses the identified needs and challenges of the target audience. By clearly defining requirements, establishing a structured workflow, and implementing best practices throughout each phase, the project aims to ensure timely.</p>
+        </div>
+
+        <div class="div-2">
+          <h2>Project</h2>
+          <p>This project focuses on transforming an unused community space into a functional and sustainable garden that benefits local residents. The goal is to create a clean, safe, and inviting environment where community members can grow fresh produce, learn about gardening, and participate in volunteer activities.</p>
+        </div>
+        
+        <div class="div-3">.
+          <h2>Our goal</h2>
+          <p>The goal of this project is to achieve a clear and effective outcome that meets the needs of its users and supports overall objectives. By focusing on organized planning, consistent progress, and high-quality execution, the project aims to deliver meaningful results within the expected timeframe.</p>
+        </div>
+     </div>
+ </body>
+</html>
